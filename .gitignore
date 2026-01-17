@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+
+# Local config
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# APK / AAB
+*.apk
+*.aab
+
+# Logs
+*.log

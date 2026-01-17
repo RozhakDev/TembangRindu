@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna Romantis Tembang Rindu -->
+    <color name="primary_color">#D81B60</color>
+    <color name="secondary_color">#F48FB1</color>
+    <color name="background_color">#FCE4EC</color>
+    <color name="text_color">#4A148C</color>
+    <color name="card_bg">#FFFFFF</color>
+</resources>
